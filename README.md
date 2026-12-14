@@ -1,6 +1,6 @@
-# WOOO STUDIO
+# WOOOO STUDIO
 
-[进入工作室](https://doyitnow.github.io/wooo-studio/)
+[进入工作室](https://doyitnow.github.io/woooo-studio/)
 
 在支持 WebGL 2 的浏览器里自由走动。首次打开需要下载约 34 MB 场景数据。
 

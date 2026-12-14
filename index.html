@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="color-scheme" content="dark">
 <meta name="description" content="走进工作室，自由漫游，亲手打开设备，看看不同时间的光。">
-<meta property="og:title" content="工作室漫游 · WOOO STUDIO">
+<meta property="og:title" content="工作室漫游 · WOOOO STUDIO">
 <meta property="og:description" content="在手机或电脑上走进这间工作室。">
-<meta property="og:image" content="https://doyitnow.github.io/wooo-studio/preview.jpg">
+<meta property="og:image" content="https://doyitnow.github.io/woooo-studio/preview.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:,">
-<title>工作室漫游 · WOOO STUDIO</title>
+<title>工作室漫游 · WOOOO STUDIO</title>
 <style>
 :root{--paper:#fff9ea;--gold:#ffd599;--dim:#e4e3dc;--edge:clamp(24px,4.35vw,82px);--line:rgba(255,255,255,.24)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
@@ -192,7 +192,7 @@ document.documentElement.style.setProperty('--view',new URLSearchParams(location
 <div id="cover"></div>
 <main id="menu">
  <header>
-   <div id="brand"><svg viewBox="0 0 42 42"><g transform="translate(21 21)"><ellipse rx="10.5" ry="16.7" transform="rotate(-37)"/><ellipse rx="10.5" ry="16.7" transform="rotate(37)"/><ellipse rx="11.2" ry="18.1" transform="rotate(90)"/></g></svg>WOOO STUDIO</div>
+   <div id="brand"><svg viewBox="0 0 42 42"><g transform="translate(21 21)"><ellipse rx="10.5" ry="16.7" transform="rotate(-37)"/><ellipse rx="10.5" ry="16.7" transform="rotate(37)"/><ellipse rx="11.2" ry="18.1" transform="rotate(90)"/></g></svg>WOOOO STUDIO</div>
    <button id="options" title="设置" aria-label="设置" disabled><svg><use href="#i-settings"/></svg></button>
  </header>
  <div id="bottom"><button id="start" class="primary" disabled><span id="startTxt">正在载入</span><svg><use href="#i-enter"/></svg></button></div>
@@ -217,7 +217,7 @@ document.documentElement.style.setProperty('--view',new URLSearchParams(location
 <div id="capture"></div><section id="problem" hidden><h2>场景未能载入</h2><p id="details"></p><button class="primary" onclick="location.reload()">重新载入</button></section>
 <script>
 (async function loadRoom(){
- const parts=[{"url":"assets/studio-00-4f9ec9b8345c1d.bin","sha":"4f9ec9b8345c1d77afb8374ec408a08d1b99bf10d6401a1e49a4a86312568530","size":3145728},{"url":"assets/studio-01-b34f1ae500d670.bin","sha":"b34f1ae500d670a0a8c8f7c966bc07c9eada788ac47459f9ab585cac2134e732","size":3145728},{"url":"assets/studio-02-ddcd406f12852b.bin","sha":"ddcd406f12852b106e376b4338586c0ca061b0370ec421dcbcad88ce9b5c312e","size":3145728},{"url":"assets/studio-03-03f5a29d43a75e.bin","sha":"03f5a29d43a75eca29da705c477b33012b5e4d42050a2d284ed1847e7eb7dcc2","size":3145728},{"url":"assets/studio-04-fecede57a8f613.bin","sha":"fecede57a8f6136ed020330215a3272307ed36818009d1ebe91278a6ad0393a9","size":3145728},{"url":"assets/studio-05-f293c88179c4f4.bin","sha":"f293c88179c4f498db8c272ef19f26e3f1f6fd5e37358634b3a2e1e0f1330ec9","size":3145728},{"url":"assets/studio-06-dfa6c8f9b26357.bin","sha":"dfa6c8f9b2635767f3705caf394d975ffc9ea754f2c9db33ee20f17dd7cbb427","size":3145728},{"url":"assets/studio-07-17353302c7241f.bin","sha":"17353302c7241ff6315d069d0e6059d610997878af23e7e831428db8e5536c7b","size":3145728},{"url":"assets/studio-08-fbcd548e493646.bin","sha":"fbcd548e493646b0ea5a860076303086ce77a22f4fa2377f56239e95ef9be71c","size":3145728},{"url":"assets/studio-09-cd3d6da3d278f9.bin","sha":"cd3d6da3d278f96aee5ae96730f6e4425e2bec81be83649cf47157932ff6896c","size":3145728},{"url":"assets/studio-10-bc4c6c4da95d4e.bin","sha":"bc4c6c4da95d4e7ecc2fd7298afcff15f30a758c8677644871045a4f9929dd89","size":2485057}], chunks=new Array(parts.length), bytes=parts.reduce((n,p)=>n+p.size,0);
+ const parts=[{"url":"assets/studio-00-4f9ec9b8345c1d.bin","sha":"4f9ec9b8345c1d77afb8374ec408a08d1b99bf10d6401a1e49a4a86312568530","size":3145728},{"url":"assets/studio-01-b34f1ae500d670.bin","sha":"b34f1ae500d670a0a8c8f7c966bc07c9eada788ac47459f9ab585cac2134e732","size":3145728},{"url":"assets/studio-02-ddcd406f12852b.bin","sha":"ddcd406f12852b106e376b4338586c0ca061b0370ec421dcbcad88ce9b5c312e","size":3145728},{"url":"assets/studio-03-03f5a29d43a75e.bin","sha":"03f5a29d43a75eca29da705c477b33012b5e4d42050a2d284ed1847e7eb7dcc2","size":3145728},{"url":"assets/studio-04-fecede57a8f613.bin","sha":"fecede57a8f6136ed020330215a3272307ed36818009d1ebe91278a6ad0393a9","size":3145728},{"url":"assets/studio-05-f293c88179c4f4.bin","sha":"f293c88179c4f498db8c272ef19f26e3f1f6fd5e37358634b3a2e1e0f1330ec9","size":3145728},{"url":"assets/studio-06-dfa6c8f9b26357.bin","sha":"dfa6c8f9b2635767f3705caf394d975ffc9ea754f2c9db33ee20f17dd7cbb427","size":3145728},{"url":"assets/studio-07-17353302c7241f.bin","sha":"17353302c7241ff6315d069d0e6059d610997878af23e7e831428db8e5536c7b","size":3145728},{"url":"assets/studio-08-fbcd548e493646.bin","sha":"fbcd548e493646b0ea5a860076303086ce77a22f4fa2377f56239e95ef9be71c","size":3145728},{"url":"assets/studio-09-cd3d6da3d278f9.bin","sha":"cd3d6da3d278f96aee5ae96730f6e4425e2bec81be83649cf47157932ff6896c","size":3145728},{"url":"assets/studio-10-12ee065b157fa9.bin","sha":"12ee065b157fa9bb3e39c533b0eb9ab48da900140942b41bc2fab1a4c60fd189","size":2485057}], chunks=new Array(parts.length), bytes=parts.reduce((n,p)=>n+p.size,0);
  const start=document.getElementById('startTxt'),progress=new Array(parts.length).fill(0);
  function update(){
    const pct=Math.floor(100*progress.reduce((a,b)=>a+b,0)/bytes);
